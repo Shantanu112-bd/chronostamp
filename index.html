@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoStamp - Digital Notary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ChronoStamp 📜</h1>
+            <p>Your Immutable Digital Notary</p>
+        </header>
+
+        <main>
+            <div class="card" id="notarize-card">
+                <h2>Notarize a New Document</h2>
+                <p>Upload a file to create a permanent, timestamped proof of its existence on the blockchain.</p>
+                <input type="file" id="fileInput">
+                <button id="notarizeButton">Stamp & Notarize</button>
+                <p id="statusMessage"></p>
+            </div>
+
+            <div class="card" id="verify-card">
+                <h2>Verify a Document</h2>
+                <p>Upload a file to check if it has been previously notarized on the blockchain.</p>
+                <input type="file" id="verifyFileInput">
+                <button id="verifyButton">Check Document</button>
+                <p id="verifyStatusMessage"></p>
+            </div>
+
+            <div class="card" id="chain-viewer">
+                <h2>Blockchain Explorer</h2>
+                <div id="blockchain">
+                    </div>
+            </div>
+            
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
